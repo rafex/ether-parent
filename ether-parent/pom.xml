@@ -124,6 +124,8 @@
 		<ether-brain-parent.version>0.1.0-SNAPSHOT</ether-brain-parent.version>
 		<ether-di.version>1.0.0-SNAPSHOT</ether-di.version>
 		<ether-cli.version>1.0.0-SNAPSHOT</ether-cli.version>
+		<ether-linux.version>1.0.0-SNAPSHOT</ether-linux.version>
+		<ether-sms.version>1.0.0-SNAPSHOT</ether-sms.version>
 	</properties>
 
 	<dependencyManagement>
@@ -239,6 +241,16 @@
 				<groupId>dev.rafex.ether.cli</groupId>
 				<artifactId>ether-cli</artifactId>
 				<version>${ether-cli.version}</version>
+			</dependency>
+			<dependency>
+				<groupId>dev.rafex.ether.linux</groupId>
+				<artifactId>ether-linux</artifactId>
+				<version>${ether-linux.version}</version>
+			</dependency>
+			<dependency>
+				<groupId>dev.rafex.ether.sms</groupId>
+				<artifactId>ether-sms</artifactId>
+				<version>${ether-sms.version}</version>
 			</dependency>
 			<dependency>
 				<groupId>dev.rafex.ether.jwt</groupId>
