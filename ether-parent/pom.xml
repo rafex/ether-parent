@@ -70,6 +70,7 @@
 		<maven-enforcer-plugin.version>3.6.2</maven-enforcer-plugin.version>
 		<maven-release-plugin.version>3.3.1</maven-release-plugin.version>
 		<flatten-maven-plugin.version>1.7.0</flatten-maven-plugin.version>
+		<native-maven-plugin.version>1.1.12</native-maven-plugin.version>
 
 		<license-maven-plugin.version>2.7.1</license-maven-plugin.version>
 		<central-publishing-maven-plugin.version>0.10.0</central-publishing-maven-plugin.version>
@@ -122,6 +123,7 @@
 		<ether-hexagonal-archetype.version>1.0.0-SNAPSHOT</ether-hexagonal-archetype.version>
 		<ether-brain-parent.version>0.1.0-SNAPSHOT</ether-brain-parent.version>
 		<ether-di.version>1.0.0-SNAPSHOT</ether-di.version>
+		<ether-cli.version>1.0.0-SNAPSHOT</ether-cli.version>
 	</properties>
 
 	<dependencyManagement>
@@ -232,6 +234,11 @@
 				<groupId>dev.rafex.ether.di</groupId>
 				<artifactId>ether-di</artifactId>
 				<version>${ether-di.version}</version>
+			</dependency>
+			<dependency>
+				<groupId>dev.rafex.ether.cli</groupId>
+				<artifactId>ether-cli</artifactId>
+				<version>${ether-cli.version}</version>
 			</dependency>
 			<dependency>
 				<groupId>dev.rafex.ether.jwt</groupId>
@@ -476,6 +483,11 @@
 					<groupId>org.codehaus.mojo</groupId>
 					<artifactId>versions-maven-plugin</artifactId>
 					<version>${versions-maven-plugin.version}</version>
+				</plugin>
+				<plugin>
+					<groupId>org.graalvm.buildtools</groupId>
+					<artifactId>native-maven-plugin</artifactId>
+					<version>${native-maven-plugin.version}</version>
 				</plugin>
 				<plugin>
 					<groupId>org.codehaus.mojo</groupId>
