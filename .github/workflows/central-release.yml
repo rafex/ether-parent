@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   central-candidate:
-    uses: rafex/ether-deployment-hub/.github/workflows/build-central-candidate.yml@b5e94a4e7b8763eec735943ad5da6d8897d0a3aa # pinned deployment contract
+    uses: rafex/ether-deployment-hub/.github/workflows/build-central-candidate.yml@602ee017f96b20f571fa62577e3d26e20122079f # pinned deployment contract
     with:
       module: ether-build-parent
       pom-path: ether-build-parent/pom.xml
